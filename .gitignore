@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Reports and test results
+reports/*.json
+reports/*.txt
+reports/*.html
+!reports/.gitkeep
+
+# Features
+features/*.feature
+!features/.gitkeep
+
+# Steps
+steps/__pycache__/
+
+# Playwright
+.playwright/
+
+# OS
+.DS_Store
+Thumbs.db
+
