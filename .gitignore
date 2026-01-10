@@ -61,3 +61,6 @@ steps/__pycache__/
 .DS_Store
 Thumbs.db
 
+# Nested repository (ignore if it exists)
+LLM-Assisted-BDD-Functional-Testing-Case-Study/
+
