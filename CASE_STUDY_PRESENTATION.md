@@ -98,25 +98,28 @@ Build an LLM-assisted Functional Testing module that:
 
 ### Features Implemented
 1. **User Authentication**
-   - Login with username/password
+   - Login with username/password (admin/admin123)
    - Session management
-   - Error handling
+   - Error handling for invalid credentials
 
 2. **User Registration**
-   - New user creation
+   - New user creation with username, email, password
    - Duplicate username prevention
-   - Form validation
+   - Form validation and success feedback
 
 3. **Approval Workflow**
-   - Request management
-   - Approval process
-   - Status tracking
+   - Request management (REQ001, REQ002)
+   - Approval process by Request ID
+   - Status tracking (PENDING → APPROVED)
 
 ### Application Structure
 - Single-page application
-- Modern UI/UX design
+- Modern UI/UX design with purple gradient theme
 - Responsive layout
 - Client-side validation
+- Real-time status updates
+
+**📸 Screenshot**: See `results/screenshot_1_login_page.png` - Shows the actual dashboard interface
 
 ---
 

@@ -23,7 +23,9 @@ This project implements an LLM-assisted Functional Testing module that generates
 │   └── orchestrator.py    # Main orchestrator
 ├── features/              # Generated Gherkin features
 ├── reports/               # Test reports and validation results
+├── results/               # Screenshots and visual outputs
 ├── requirements.txt       # Python dependencies
+├── setup_openai.py        # OpenAI API key setup script
 └── .env.example          # Environment variables template
 ```
 
@@ -35,11 +37,16 @@ This project implements an LLM-assisted Functional Testing module that generates
    playwright install
    ```
 
-2. **Configure Environment**
+2. **Configure Environment (Optional)**
    ```bash
-   cp .env.example .env
-   # Add your OpenAI API key to .env
+   # Option 1: Use setup script
+   python setup_openai.py
+   
+   # Option 2: Manual setup
+   copy .env.example .env
+   # Edit .env and add your OpenAI API key
    ```
+   **Note**: API key is optional - system works in mock mode without it!
 
 3. **Run the Application**
    ```bash
@@ -61,8 +68,17 @@ This project implements an LLM-assisted Functional Testing module that generates
 6. Reports are generated
 
 ## Output
-- Generated Gherkin scenarios (`.feature` files)
-- Validation reports
-- Test execution results
-- Manual approval records
+- Generated Gherkin scenarios (`.feature` files in `features/`)
+- Validation reports (in `reports/`)
+- Test execution results (in `reports/`)
+- Manual approval records (in `reports/approvals.json`)
+- Screenshots (save to `results/` folder for PowerPoint)
+
+## Documentation
+- `CASE_STUDY_PRESENTATION.md` - Complete 20-slide presentation content
+- `CASE_STUDY_DOCUMENTATION.md` - Detailed technical documentation
+- `SETUP_GUIDE.md` - Step-by-step setup instructions
+- `OPENAI_SETUP_GUIDE.md` - OpenAI API key configuration guide
+- `QUICK_SETUP.md` - Quick reference for setup
+- `COMPLETE_SETUP_SUMMARY.md` - Complete setup summary with screenshots
 

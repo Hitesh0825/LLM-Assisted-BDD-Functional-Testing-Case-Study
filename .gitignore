@@ -40,6 +40,14 @@ reports/*.txt
 reports/*.html
 !reports/.gitkeep
 
+# Results folder - allow screenshots
+results/*.png
+results/*.jpg
+results/*.jpeg
+results/*.gif
+!results/.gitkeep
+!results/README.md
+
 # Features
 features/*.feature
 !features/.gitkeep
