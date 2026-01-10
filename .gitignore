@@ -40,13 +40,12 @@ reports/*.txt
 reports/*.html
 !reports/.gitkeep
 
-# Results folder - allow screenshots
-results/*.png
-results/*.jpg
-results/*.jpeg
-results/*.gif
-!results/.gitkeep
-!results/README.md
+# Results folder - allow screenshots (PNG files should be committed)
+# Don't ignore PNG/JPG files in results folder - they're needed for presentation
+!results/*.png
+!results/*.jpg
+!results/*.jpeg
+!results/*.gif
 
 # Features
 features/*.feature
